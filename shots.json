@@ -1,0 +1,5 @@
+[
+  { "name": "1-spring.jpg", "query": "?shot=spring&seed=1" },
+  { "name": "2-harvest.jpg", "query": "?shot=harvest&seed=1" },
+  { "name": "3-autumn.jpg", "query": "?shot=autumn&seed=1" }
+]
